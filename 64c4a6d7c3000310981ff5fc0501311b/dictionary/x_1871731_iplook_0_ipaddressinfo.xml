@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="c9bae217c3400310981ff5fc0501310e" label="IPAddressInfo" max_length="40" name="x_1871731_iplook_0_ipaddressinfo" type="collection">
+        <element label="IPAddressInfo" max_length="40" name="ipaddressinfo" type="string"/>
+        <element label="City" max_length="40" name="city" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+    </element>
+</database>
